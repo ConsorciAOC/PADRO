@@ -323,7 +323,11 @@ Si no s'informa el codi de municipi i de província en la petició, la consulta 
 
 A l'entorn de PRE, els documents consultats retornaran un NO_CONSTA. 
 
-> :warning:Els serveis d’expedició de volants del Padró Municipal d’Habitants desplegats a les Administracions Locals i Diputacions no disposen d’un entorn de proves i les consultes retornen dades de producció.
+| TIPUS_LITERAL | TIPUS | DOCUMENT | CODI_MUNICIPI | CODI_PROVINCIA |
+| --- | --- | --- | --- | --- |
+| NIF | 1 | 12344321Z | 023 | 17 |
+| PASSAPORT | 2 | RA12345678 | 023 | 17 |
+| PERMIS_RESIDENCIA/NIE | 3 | Z2757735Z | 023 | 17 |
 
 > :warning:Cal tenir present que l'informació que es consulta és confidencial i l'usuari és responsable de la seva utilització únicament en el marc de l'activitat laboral i en la estricta forma que exigeixi el compliment de les seves funcions. Tant el CAOC com el MAP / INE emmagatzemem, per a les corresponents auditories, les dades de les persones que hi accedeixen i les consultes efectuades.
 
